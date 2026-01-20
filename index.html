@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Розклад занять</title>
+
+  <!-- ОБЯЗАТЕЛЬНО -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="icon.png" class="logo">
+  <h1>Розклад занять</h1>
+  <button id="themeBtn">🌙</button>
+</header>
+
+<nav class="days">
+  <button onclick="showDay('pn')">Пн</button>
+  <button onclick="showDay('vt')">Вт</button>
+  <button onclick="showDay('sr')">Ср</button>
+  <button onclick="showDay('ct')">Чт</button>
+  <button onclick="showDay('pt')">Пт</button>
+</nav>
+
+<main id="content"></main>
+
+<script src="script.js"></script>
+</body>
+</html>
